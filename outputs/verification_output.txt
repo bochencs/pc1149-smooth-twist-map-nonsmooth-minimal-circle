@@ -1,0 +1,10 @@
+=== Lean 4.35.0 Check (sh check_lean.sh) ===
+'TwistCircle.minimal_of_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistCircle.chord_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistCircle.zero_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistCircle.choose_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistCircle.slope_persistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Verifier (python3 -I -B verify_pc1149.py) ===
+Exact Laurent identities passed.
+Endpoint cycle and rotation tests passed for 540 cases.
